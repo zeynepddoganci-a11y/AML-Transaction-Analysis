@@ -46,3 +46,4 @@ Thresholds were tuned on the Validation set to maximize F1-score prior to final 
 
 ## Tech Stack
 `Python` • `Pandas` • `NumPy` • `Scikit-Learn` • `LightGBM` • `SciPy (Sparse Matrices)` • `Matplotlib`
+![Distribution Shift](shift_chart.png)
